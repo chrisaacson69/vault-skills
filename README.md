@@ -1,6 +1,6 @@
-# Claude Code Skills — Architecture, Not Just Skills
+# Vault Skills — A Personal Knowledge System for Claude Code
 
-A small, composable, pointer-based skill library for Claude Code. The interesting part is the **architecture**, not the catalog: a three-layer pattern that scales from one skill to a working personal knowledge system.
+A small, composable, pointer-based skill library for Claude Code, built around a personal knowledge vault. The interesting part is the **architecture**, not the catalog: a three-layer pattern that scales from one skill to a working personal knowledge system.
 
 ## The thesis
 
@@ -19,7 +19,7 @@ The mistake at every scale is asking the fluent component to do the deterministi
 ## What's in this repo
 
 ```
-claude-skills/
+vault-skills/
 ├── shared/                    # Dispatcher → handler → specific-tool library
 │   ├── README.md              # Architecture + design principles + flag discipline
 │   ├── content-extract.md     # Dispatcher: detect source type, route to handler
@@ -52,7 +52,7 @@ If you've seen [mattpocock/skills](https://github.com/mattpocock/skills), this i
 
 ```bash
 # Clone into your user-level Claude config
-git clone https://github.com/<your-handle>/claude-skills.git ~/.claude/skills-architecture
+git clone https://github.com/<your-handle>/vault-skills.git ~/.claude/vault-skills
 ```
 
 Then either:
